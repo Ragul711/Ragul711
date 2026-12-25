@@ -5,7 +5,7 @@
 **2nd-Year B.Tech · Artificial Intelligence & Data Science**  
 Autonomous Agents & Robotics Systems · Amrita Vishwa Vidyapeetham, Coimbatore
 
-[![CGPA](https://img.shields.io/badge/CGPA-9.13%2F10-F59E0B?style=flat-square)](#education)
+[![CGPA](https://img.shields.io/badge/CGPA-9.15%2F10-F59E0B?style=flat-square)](#education)
 [![Focus](https://img.shields.io/badge/Focus-Computer_Vision_%7C_Robotics_%7C_Deep_Learning-1F2937?style=flat-square)](#featured-projects)
 [![LeetCode](https://img.shields.io/badge/LeetCode-111%2B_Solved_(Python)-DC2626?style=flat-square&logo=leetcode&logoColor=white)](https://github.com/Ragul711/synchub)
 [![Email](https://img.shields.io/badge/Email-Contact_Me-2563EB?style=flat-square)](mailto:cb.ai.u4aar25040@cb.students.amrita.edu)
@@ -18,7 +18,7 @@ Autonomous Agents & Robotics Systems · Amrita Vishwa Vidyapeetham, Coimbatore
 
 I'm a 2nd-year undergraduate pursuing a **B.Tech in Artificial Intelligence & Data Science** (specializing in **Autonomous Agents and Robotics Systems**) at Amrita Vishwa Vidyapeetham, Coimbatore. My work centers on **Deep Learning**, **Computer Vision**, **Object Detection**, and deploying real-time vision pipelines on embedded robotics platforms like the **WaveShare Rover**, alongside signal processing and consistent Python problem-solving.
 
-- **Education:** B.Tech in AI & Data Science (Autonomous Agents & Robotics Systems) · 2nd Year · **CGPA: 9.13/10**
+- **Education:** B.Tech in AI & Data Science (Autonomous Agents & Robotics Systems) · 2nd Year · **CGPA: 9.15/10**
 - **Problem Solving:** **111+ LeetCode problems solved in Python** (**21-day longest streak**) — solutions logged in [`synchub`](https://github.com/Ragul711/synchub)
 - **Reach me:** [cb.ai.u4aar25040@cb.students.amrita.edu](mailto:cb.ai.u4aar25040@cb.students.amrita.edu)
 
@@ -71,7 +71,7 @@ I'm a 2nd-year undergraduate pursuing a **B.Tech in Artificial Intelligence & Da
 ### Education
 
 **Amrita Vishwa Vidyapeetham** — *Coimbatore, Tamil Nadu*  
-B.Tech in Artificial Intelligence & Data Science (Autonomous Agents and Robotics Systems) · **2nd Year** · **CGPA: 9.13/10**
+B.Tech in Artificial Intelligence & Data Science (Autonomous Agents and Robotics Systems) · **2nd Year** · **CGPA: 9.15/10**
 
 ---
 
