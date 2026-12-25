@@ -19,7 +19,7 @@ Autonomous Agents & Robotics Systems · Amrita Vishwa Vidyapeetham, Coimbatore
 I'm a 2nd-year undergraduate pursuing a **B.Tech in Artificial Intelligence & Data Science** (specializing in **Autonomous Agents and Robotics Systems**) at Amrita Vishwa Vidyapeetham, Coimbatore. My work centers on **Deep Learning**, **Computer Vision**, **Object Detection**, and deploying real-time vision pipelines on embedded robotics platforms like the **WaveShare Rover**, alongside signal processing and consistent Python problem-solving.
 
 - **Education:** B.Tech in AI & Data Science (Autonomous Agents & Robotics Systems) · 2nd Year · **CGPA: 9.15/10**
-- **Problem Solving:** **130+ LeetCode problems solved in Python** (**21-day longest streak**) — solutions logged in [`synchub`](https://github.com/Ragul711/synchub)
+- **Problem Solving:** **130+ LeetCode problems solved in Python** (**50-day longest streak**) — solutions logged in [`synchub`](https://github.com/Ragul711/synchub)
 - **Reach me:** [cb.ai.u4aar25040@cb.students.amrita.edu](mailto:cb.ai.u4aar25040@cb.students.amrita.edu)
 
 ---
